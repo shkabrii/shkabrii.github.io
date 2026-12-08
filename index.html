@@ -423,6 +423,8 @@ a:hover { color: var(--primary-hover); text-decoration: underline; }
 .news-body { font-size: 0.97rem; color: var(--text); line-height: 1.6; }
 .news-body a { color: var(--primary); }
 
+.oss-list .news-date a { font-weight: 600; white-space: nowrap; }
+
 /* ────── CONTACT ────── */
 .contact-list { list-style: none; }
 .contact-list li {
@@ -632,6 +634,19 @@ footer a:hover { color: var(--primary); }
       </div>
 
       <div class="pub-entry">
+        <div class="pub-entry-thumb"><img src="assets/papers/hypgcrl.png" alt="Outperforming 1000 Euclidean Layers With Hyperbolic Goal-Conditioned RL" loading="lazy"></div>
+        <div class="pub-entry-body">
+          <h3><a href="https://arxiv.org/abs/2610.20009" target="_blank" rel="noopener">Outperforming 1000 Euclidean Layers With Hyperbolic Goal-Conditioned RL</a></h3>
+          <div class="pub-authors">T. Klein*, T. Lang*, <span class="me">A. Shkabrii</span>, L. Miklautz, C. Plant, Y. Velaj, S. Tschiatschek</div>
+          <div class="pub-venue">arXiv preprint, 2026</div>
+          <div class="pub-links">
+          <a href="https://arxiv.org/abs/2610.20009" target="_blank" rel="noopener"><i class="fa-regular fa-file-lines"></i>Paper</a>
+          <a href="https://github.com/Probabilistic-and-Interactive-ML/HypGCRL" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i>Code</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pub-entry">
         <div class="pub-entry-thumb"><img src="assets/papers/fairsplit.png" data-full="assets/papers/fairsplit-full.png" alt="FairSplit: Decomposing the Embedding Space for Fair Classification" loading="lazy"></div>
         <div class="pub-entry-body">
           <h3><a href="https://neurips.cc/virtual/2026/loc/sydney/poster/148629" target="_blank" rel="noopener">FairSplit: Decomposing the Embedding Space for Fair Classification</a></h3>
@@ -641,19 +656,6 @@ footer a:hover { color: var(--primary); }
           <a href="https://arxiv.org/abs/2610.39031" target="_blank" rel="noopener"><i class="fa-regular fa-file-lines"></i>Paper</a>
           <a href="https://github.com/shkabrii/fairsplit" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i>Code</a>
           <a href="https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148629.png" target="_blank" rel="noopener"><i class="fa-regular fa-image"></i>Poster</a>
-          </div>
-        </div>
-      </div>
-
-      <div class="pub-entry">
-        <div class="pub-entry-thumb"><img src="assets/papers/hypgcrl.png" alt="Outperforming 1000 Euclidean Layers With Hyperbolic Goal-Conditioned RL" loading="lazy"></div>
-        <div class="pub-entry-body">
-          <h3><a href="https://arxiv.org/abs/2610.20009" target="_blank" rel="noopener">Outperforming 1000 Euclidean Layers With Hyperbolic Goal-Conditioned RL</a></h3>
-          <div class="pub-authors">T. Klein, T. Lang, <span class="me">A. Shkabrii</span>, L. Miklautz, Y. Velaj, S. Tschiatschek</div>
-          <div class="pub-venue">arXiv preprint, 2026</div>
-          <div class="pub-links">
-          <a href="https://arxiv.org/abs/2610.20009" target="_blank" rel="noopener"><i class="fa-regular fa-file-lines"></i>Paper</a>
-          <a href="https://github.com/Probabilistic-and-Interactive-ML/HypGCRL" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i>Code</a>
           </div>
         </div>
       </div>
@@ -727,6 +729,21 @@ footer a:hover { color: var(--primary); }
         </div>
       </div>
     </div>
+  </section>
+
+  <!-- ══════ OPEN SOURCE ══════ -->
+  <section class="home-section" id="opensource">
+    <h2 class="section-heading">Open Source</h2>
+    <ul class="news-list oss-list">
+      <li class="news-item">
+        <div class="news-date"><a href="https://github.com/research-tooling/hpc-compute" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> hpc-compute</a></div>
+        <div class="news-body">See all your GPU clusters in one place: your running jobs, free GPUs, and how much compute budget you have left.</div>
+      </li>
+      <li class="news-item">
+        <div class="news-date"><a href="https://github.com/research-tooling/hpc-experiments" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> hpc-experiments</a></div>
+        <div class="news-body">Let Claude Code run your ML experiments on GPU clusters: you approve the plan, and it starts the jobs, keeps an eye on them, and restarts the ones that fail.</div>
+      </li>
+    </ul>
   </section>
 
   <!-- ══════ CONTACT ══════ -->
